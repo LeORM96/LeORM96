@@ -1,10 +1,6 @@
-<!-- Public GitHub profile. Native Markdown + locally versioned SVG and user-supplied workshop illustration. -->
+<!-- Public GitHub profile. Native Markdown + locally versioned SVG. -->
 <p align="center">
   <img src="./assets/workshop-heading.svg" alt="Shahid Mulani — The developer’s workshop. Software, AI, data, IoT and design." width="100%" />
-</p>
-
-<p align="center">
-  <img src="./assets/workshop-illustration.png" width="355" alt="Illustrated warm creative workspace: developer with headphones, code, interface sketches, data charts, electronics and plants." />
 </p>
 
 <p align="center"><strong>Design it. Build it. Test it. Make it useful.</strong></p>
