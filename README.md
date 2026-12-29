@@ -1,6 +1,6 @@
 <!-- Public GitHub profile. Native Markdown + locally versioned SVG. -->
 <p align="center">
-  <img src="./assets/workshop-heading.svg" alt="Shahid Mulani — The developer’s workshop. Software, AI, data, IoT and design." width="100%" />
+  <img src="./assets/profile-banner.svg" alt="Shahid Mulani | Software, applied AI, IoT, data and UI/UX" width="100%" />
 </p>
 
 <p align="center"><strong>Design it. Build it. Test it. Make it useful.</strong></p>
