@@ -1,16 +1,72 @@
-## Hi there 👋
+<!-- Public GitHub profile. Native Markdown + locally versioned SVG. -->
+<p align="center">
+  <img src="./assets/profile-banner.svg" width="100%" alt="Shahid Mulani | Software, applied AI, IoT, data and UI/UX" />
+</p>
 
-<!--
-**LeORM96/LeORM96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b><a href="https://leorm96.github.io/PortFolio/">Portfolio ↗</a></b> &nbsp;·&nbsp;
+  <b><a href="https://leorm96.github.io/PortFolio/#resume">Résumé ↗</a></b> &nbsp;·&nbsp;
+  <b><a href="https://www.linkedin.com/in/shahid-raju-mulani-287b19291">LinkedIn ↗</a></b> &nbsp;·&nbsp;
+  <b><a href="https://leorm96.github.io/PortFolio/graphics.html">Design work ↗</a></b>
+</p>
 
-Here are some ideas to get you started:
+## Hi, I'm Shahid.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a third-year B.Tech Information Technology student at Walchand College of Engineering, Sangli (Class of 2028). I enjoy the full journey from problem discovery and interaction design to software, data pipelines and connected devices.
+
+**Currently exploring:** AI-assisted developer tools, full-stack product development, data analytics and IoT.  
+**Open to:** paid internships in software engineering, AI, data analytics and UI/UX.
+
+## What I build
+
+| Focus | Approach |
+| :--- | :--- |
+| **Software & web** | Responsive interfaces, REST APIs, databases and role-based workflows |
+| **AI & analytics** | Evidence-first diagnostics, reproducible analysis and decision-support systems |
+| **IoT** | Sensor-to-cloud prototypes, telemetry and live visualization |
+| **Product & visual design** | Usable interactions, typography, accessible layouts and graphic design |
+
+## Open-source lab
+
+| Project | Why it exists |
+| :--- | :--- |
+| [**TraceLens**](https://github.com/LeORM96/TraceLens) · [Live lab ↗](https://leorm96.github.io/TraceLens/) | Evidence-first incident diagnosis and replay for device-to-cloud pipelines. |
+| [**TableGuard**](https://github.com/LeORM96/TableGuard) | An offline Python quality gate for CSV exports before they reach dashboards or pipelines. |
+| [**RedactBridge**](https://github.com/LeORM96/RedactBridge) | Local text-redaction preflight for support logs and AI workflows; supports human review, not guaranteed anonymization. |
+
+These are early-stage, AI-assisted open-source projects. Each prioritizes reproducible examples, documented limitations and automated tests over inflated adoption claims.
+
+## Selected product & analytics work
+
+| Project | Explore |
+| :--- | :--- |
+| **Olist Delivery Analytics** | [Public dashboard ↗](https://leorm96.github.io/olist-delivery-demo/) · [Source](https://github.com/LeORM96/olist-delivery-demo) — aggregated analysis of 99,441 historical e-commerce orders. |
+| **PipelinePulse SDR** | [Source](https://github.com/LeORM96/PipelinePulse-SDR) — fictional B2B CRM and sales-pipeline workflow lab. |
+| **Personal portfolio** | [Live portfolio ↗](https://leorm96.github.io/PortFolio/) · [Source](https://github.com/LeORM96/PortFolio) — case studies, projects and graphic design. |
+
+More case studies, including fintech, decision analytics, campus operations and transit, are on my [portfolio](https://leorm96.github.io/PortFolio/).
+
+## Open-source participation
+
+Selected AI-agent-assisted contributions to external projects (links show the current review state):
+
+- [AgentHaven #342](https://github.com/laaielichter/AgentHaven/pull/342) — Gemini CLI integration and board hooks.
+- [marketingdashboard #33](https://github.com/theBigGavin/marketingdashboard/pull/33) — persistent TV panel zoom.
+- [PyGraphistry #3324](https://github.com/graphistry/pygraphistry/pull/3324) — Boolean detection performance change.
+
+Submitted work is not the same as merged upstream work; check each linked PR for status.
+
+## Toolbox
+
+| Area | Working with / learning |
+| :--- | :--- |
+| Languages | `Python` `JavaScript` `TypeScript` `C++` `SQL` |
+| Frontend | `React` `Vite` `HTML/CSS` `Tailwind CSS` `Bootstrap` |
+| Backend | `Node.js` `Express` `FastAPI` `Flask` `REST` `WebSockets` |
+| Data & cloud | `PostgreSQL` `MongoDB` `SQLite` `Supabase` `Power BI` `Tableau` |
+| Embedded systems | `ESP32` `Raspberry Pi` `AD8232` |
+| Workflow & design | `Git/GitHub` `CI` `Canva` `UI/UX` |
+
+---
+
+<p align="center"><b>Curious about a project?</b> Start with a demo or README, then explore the code and tests.</p>
