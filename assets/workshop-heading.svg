@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 172" role="img" aria-labelledby="title desc">
+  <title id="title">Shahid Mulani — The Developer's Workshop</title>
+  <desc id="desc">Warm graphite, walnut, parchment, sage and brass, with schematic notebook linework.</desc>
+  <rect x="1" y="1" width="998" height="170" rx="21" fill="#24231f" stroke="#82715b" stroke-width="2"/>
+  <rect x="17" y="17" width="966" height="138" rx="13" fill="#302d27" stroke="#625747"/>
+  <path d="M42 37h916M42 134h916" stroke="#a08b6b" stroke-dasharray="3 7" opacity=".55"/>
+  <g font-family="Georgia,Times New Roman,serif">
+    <text x="47" y="86" fill="#ead8b7" font-size="49" font-weight="bold">Shahid Mulani</text>
+    <text x="49" y="115" fill="#d5bb91" font-size="20">The developer’s workshop</text>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="2.1" fill="#c7d1aa">
+    <text x="50" y="28">LEORM96 / FIELD NOTES</text>
+    <text x="49" y="151" fill="#d4bc95" font-size="12">SOFTWARE  /  AI  /  DATA  /  IoT  /  DESIGN</text>
+  </g>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#bd9d69" stroke-width="2">
+    <rect x="780" y="60" width="58" height="42" rx="3"/><path d="M787 68h44v26h-44zM775 107h68M803 103v4"/>
+    <rect x="865" y="59" width="65" height="44" rx="4"/><path d="M873 96l11-12 10 5 15-16 12 4"/>
+    <path d="M838 81h27M906 103v16h-96v-11" stroke-dasharray="3 5"/><circle cx="906" cy="119" r="4" fill="#dfbd7e"/>
+    <path d="M742 74l10-9m-10 9 10 9m12-18 10 9-10 9" stroke="#b5b98a"/>
+  </g>
+  <g fill="#a8ad7e" stroke="#24231f" stroke-width="1"><circle cx="952" cy="27" r="4"/><circle cx="941" cy="27" r="4"/><circle cx="930" cy="27" r="4"/></g>
+</svg>

@@ -1,7 +1,14 @@
-<!-- Public GitHub profile. Native Markdown + locally versioned SVG. -->
+<!-- Public GitHub profile. Native Markdown + locally versioned SVG and user-supplied workshop illustration. -->
 <p align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Shahid Mulani | Software, applied AI, IoT, data and UI/UX" />
+  <img src="./assets/workshop-heading.svg" alt="Shahid Mulani — The developer’s workshop. Software, AI, data, IoT and design." width="100%" />
 </p>
+
+<p align="center">
+  <img src="./assets/workshop-illustration.png" width="355" alt="Illustrated warm creative workspace: developer with headphones, code, interface sketches, data charts, electronics and plants." />
+</p>
+
+<p align="center"><strong>Design it. Build it. Test it. Make it useful.</strong></p>
+<p align="center"><em>From the first sketch to working software, data and connected devices.</em></p>
 
 <p align="center">
   <b><a href="https://leorm96.github.io/PortFolio/">Portfolio ↗</a></b> &nbsp;·&nbsp;
@@ -10,14 +17,15 @@
   <b><a href="https://leorm96.github.io/PortFolio/graphics.html">Design work ↗</a></b>
 </p>
 
-## Hi, I'm Shahid.
+## Welcome to my workshop
 
-I'm a third-year B.Tech Information Technology student at Walchand College of Engineering, Sangli (Class of 2028). I enjoy the full journey from problem discovery and interaction design to software, data pipelines and connected devices.
+I’m Shahid, a third-year B.Tech Information Technology student at Walchand College of Engineering, Sangli (Class of 2028). My desk is where software, electronics, curious experiments and creative design meet. I enjoy turning messy real-world problems into thoughtful interfaces, practical tools and tested systems.
 
-**Currently exploring:** AI-assisted developer tools, full-stack product development, data analytics and IoT.  
+**On the workbench:** AI-assisted developer tools, full-stack products, data analytics and IoT.
+
 **Open to:** paid internships in software engineering, AI, data analytics and UI/UX.
 
-## What I build
+## 01 / The workbench
 
 | Focus | Approach |
 | :--- | :--- |
@@ -26,7 +34,7 @@ I'm a third-year B.Tech Information Technology student at Walchand College of En
 | **IoT** | Sensor-to-cloud prototypes, telemetry and live visualization |
 | **Product & visual design** | Usable interactions, typography, accessible layouts and graphic design |
 
-## Open-source lab
+## 02 / Open-source lab
 
 | Project | Why it exists |
 | :--- | :--- |
@@ -36,7 +44,7 @@ I'm a third-year B.Tech Information Technology student at Walchand College of En
 
 These are early-stage, AI-assisted open-source projects. Each prioritizes reproducible examples, documented limitations and automated tests over inflated adoption claims.
 
-## Selected product & analytics work
+## 03 / Project shelf
 
 | Project | Explore |
 | :--- | :--- |
@@ -46,17 +54,18 @@ These are early-stage, AI-assisted open-source projects. Each prioritizes reprod
 
 More case studies, including fintech, decision analytics, campus operations and transit, are on my [portfolio](https://leorm96.github.io/PortFolio/).
 
-## Open-source participation
+## 04 / Contributions beyond my desk
 
 Selected AI-agent-assisted contributions to external projects (links show the current review state):
 
 - [AgentHaven #342](https://github.com/laaielichter/AgentHaven/pull/342) — Gemini CLI integration and board hooks.
+- [AgentHaven #409](https://github.com/laaielichter/AgentHaven/pull/409) — Qwen Code connection support; 533 local tests passed, pending upstream review.
 - [marketingdashboard #33](https://github.com/theBigGavin/marketingdashboard/pull/33) — persistent TV panel zoom.
 - [PyGraphistry #3324](https://github.com/graphistry/pygraphistry/pull/3324) — Boolean detection performance change.
 
 Submitted work is not the same as merged upstream work; check each linked PR for status.
 
-## Toolbox
+## 05 / Tools of the trade
 
 | Area | Working with / learning |
 | :--- | :--- |
@@ -69,4 +78,4 @@ Submitted work is not the same as merged upstream work; check each linked PR for
 
 ---
 
-<p align="center"><b>Curious about a project?</b> Start with a demo or README, then explore the code and tests.</p>
+<p align="center"><b>Always curious. Always building.</b> Explore a demo, then the source, tests and project notes.</p>
