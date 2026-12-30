@@ -54,8 +54,8 @@ More case studies, including fintech, decision analytics, campus operations and 
 
 Selected AI-agent-assisted contributions to external projects (links show the current review state):
 
-- [AgentHaven #342](https://github.com/laaielichter/AgentHaven/pull/342) — Gemini CLI integration and board hooks.
-- [AgentHaven #409](https://github.com/laaielichter/AgentHaven/pull/409) — Qwen Code connection support; 533 local tests passed, pending upstream review.
+- [AgentHaven #342](https://github.com/laaielichter/AgentHaven/pull/342) — Gemini CLI integration and board hooks; merged in [v0.13.0](https://github.com/laaielichter/AgentHaven/releases/tag/v0.13.0).
+- [AgentHaven #409](https://github.com/laaielichter/AgentHaven/pull/409) — Qwen Code connection support; 533 local tests passed; merged in [v0.13.0](https://github.com/laaielichter/AgentHaven/releases/tag/v0.13.0).
 - [marketingdashboard #33](https://github.com/theBigGavin/marketingdashboard/pull/33) — persistent TV panel zoom.
 - [PyGraphistry #3324](https://github.com/graphistry/pygraphistry/pull/3324) — Boolean detection performance change.
 
